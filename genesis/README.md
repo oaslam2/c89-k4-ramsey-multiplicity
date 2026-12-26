@@ -2,6 +2,8 @@
 
 Vouch Labs · Genesis · December 26, 2026
 
+[Play the puzzle and watch the film](https://genesis-one-question.oa236.chatgpt.site/) · [Read the follow-up across 65,536 synthetic tasks](followup/README.md)
+
 Imagine that a machine accepts a blue sphere and rejects an orange cube. Does it care about color or shape? If you only get one more try, choose an object that forces the two explanations to disagree.
 
 Our experiment asks a harder version of that question. Which test will settle the most decisions downstream? A question that splits the possible explanations evenly can leave most of the decisions unresolved.
@@ -16,11 +18,12 @@ In a [separate filing preparation study](filings/README.md), a simpler control a
 
 ## Check the arithmetic
 
-Download this branch and run these commands from the genesis directory with Python 3.10 or newer. Both scripts work offline using only the standard library.
+Download this branch and run these commands from the genesis directory with Python 3.10 or newer. All three scripts work offline using only the standard library.
 
 ```sh
 python3 -IB question/verify.py
 python3 -IB filings/recompute.py
+python3 -IB followup/check.py
 ```
 
 The [task counts](question/counts.jsonl.gz) and [timing ratios](filings/ratios.csv) let you check the published summaries. Vouch generated the runs and checked them internally. The files omit source inputs and the private engine, so they cannot independently reproduce training or validate the origin of the data. AI tools assisted with implementation and review.
