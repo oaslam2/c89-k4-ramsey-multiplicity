@@ -1,0 +1,196 @@
+{
+  "study": "Vouch Genesis | One-question pilot",
+  "uncompressed_sha256": "63e0a7b029e4548f272dfdea56fb9f624d8f71fc0a29dc0928fc2bef45a2a31c",
+  "overall": {
+    "tasks": 6144,
+    "decisions": 147456,
+    "certified": {
+      "before": 24948,
+      "entropy": 69255,
+      "selected": 76030,
+      "exact": 77577,
+      "reset": 75948,
+      "random": 59546
+    },
+    "selected_vs": {
+      "before": {
+        "gained": 51082,
+        "lost": 0,
+        "net": 51082,
+        "mean_per_task": 8.31413,
+        "approx_95pct_per_task": [
+          8.18986,
+          8.4384
+        ]
+      },
+      "entropy": {
+        "gained": 21205,
+        "lost": 14430,
+        "net": 6775,
+        "mean_per_task": 1.1027,
+        "approx_95pct_per_task": [
+          0.96389,
+          1.24151
+        ]
+      },
+      "exact": {
+        "gained": 5043,
+        "lost": 6590,
+        "net": -1547,
+        "mean_per_task": -0.25179,
+        "approx_95pct_per_task": [
+          -0.34019,
+          -0.1634
+        ]
+      },
+      "reset": {
+        "gained": 3145,
+        "lost": 3063,
+        "net": 82,
+        "mean_per_task": 0.01335,
+        "approx_95pct_per_task": [
+          -0.04954,
+          0.07624
+        ]
+      },
+      "random": {
+        "gained": 29595,
+        "lost": 13111,
+        "net": 16484,
+        "mean_per_task": 2.68294,
+        "approx_95pct_per_task": [
+          2.50746,
+          2.85843
+        ]
+      }
+    }
+  },
+  "fresh": {
+    "tasks": 3072,
+    "decisions": 73728,
+    "certified": {
+      "before": 12780,
+      "entropy": 35820,
+      "selected": 39506,
+      "exact": 40256,
+      "reset": 39538,
+      "random": 30447
+    },
+    "selected_vs": {
+      "before": {
+        "gained": 26726,
+        "lost": 0,
+        "net": 26726,
+        "mean_per_task": 8.69987,
+        "approx_95pct_per_task": [
+          8.52647,
+          8.87327
+        ]
+      },
+      "entropy": {
+        "gained": 11070,
+        "lost": 7384,
+        "net": 3686,
+        "mean_per_task": 1.19987,
+        "approx_95pct_per_task": [
+          0.99877,
+          1.40097
+        ]
+      },
+      "exact": {
+        "gained": 2281,
+        "lost": 3031,
+        "net": -750,
+        "mean_per_task": -0.24414,
+        "approx_95pct_per_task": [
+          -0.36069,
+          -0.12759
+        ]
+      },
+      "reset": {
+        "gained": 1523,
+        "lost": 1555,
+        "net": -32,
+        "mean_per_task": -0.01042,
+        "approx_95pct_per_task": [
+          -0.09634,
+          0.07551
+        ]
+      },
+      "random": {
+        "gained": 15534,
+        "lost": 6475,
+        "net": 9059,
+        "mean_per_task": 2.94889,
+        "approx_95pct_per_task": [
+          2.70028,
+          3.1975
+        ]
+      }
+    }
+  },
+  "transfer": {
+    "tasks": 3072,
+    "decisions": 73728,
+    "certified": {
+      "before": 12168,
+      "entropy": 33435,
+      "selected": 36524,
+      "exact": 37321,
+      "reset": 36410,
+      "random": 29099
+    },
+    "selected_vs": {
+      "before": {
+        "gained": 24356,
+        "lost": 0,
+        "net": 24356,
+        "mean_per_task": 7.92839,
+        "approx_95pct_per_task": [
+          7.75135,
+          8.10542
+        ]
+      },
+      "entropy": {
+        "gained": 10135,
+        "lost": 7046,
+        "net": 3089,
+        "mean_per_task": 1.00553,
+        "approx_95pct_per_task": [
+          0.81417,
+          1.1969
+        ]
+      },
+      "exact": {
+        "gained": 2762,
+        "lost": 3559,
+        "net": -797,
+        "mean_per_task": -0.25944,
+        "approx_95pct_per_task": [
+          -0.39239,
+          -0.12649
+        ]
+      },
+      "reset": {
+        "gained": 1622,
+        "lost": 1508,
+        "net": 114,
+        "mean_per_task": 0.03711,
+        "approx_95pct_per_task": [
+          -0.05475,
+          0.12897
+        ]
+      },
+      "random": {
+        "gained": 14061,
+        "lost": 6636,
+        "net": 7425,
+        "mean_per_task": 2.41699,
+        "approx_95pct_per_task": [
+          2.16957,
+          2.66441
+        ]
+      }
+    }
+  }
+}
