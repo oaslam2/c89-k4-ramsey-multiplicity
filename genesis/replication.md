@@ -27,7 +27,7 @@ After an initial 16-run exploration we fixed the comparisons and seed ranges for
 
 Each row below is one training run and one split. Sum each method column, or pair the two rows per run and divide their combined difference by 512. For the interval use the mean of those 64 differences plus or minus 1.99834 times their sample standard error. Gains and losses compare the revised four-batch method with the earlier four-batch method.
 
-Vouch internally checked question choices and outputs using a second implementation. These aggregate counts support arithmetic checks. Independent reproduction of training remains open. The original 32-round study and the earlier comparison in the film are separate from this test. No model weights or production services changed.
+Vouch internally checked question choices and outputs using a second implementation. These aggregate counts support arithmetic checks. Independent reproduction of training remains open. The original 32-round study and the earlier comparison in the film are separate from this test. We trained the experimental question selectors. Foundation model weights and production services stayed unchanged.
 
 | Run | Families | Earlier | Revised last | Revised all | Exact | Gained | Lost |
 |---:|---|---:|---:|---:|---:|---:|---:|
