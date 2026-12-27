@@ -1,0 +1,65 @@
+1
+00:00:00,240 --> 00:00:04,260
+There's a line in your code
+that costs money every time it runs.
+
+2
+00:00:05,020 --> 00:00:06,590
+It's the one that calls the model.
+
+3
+00:00:09,120 --> 00:00:13,470
+So we took a batch of 24 test cases,
+
+4
+00:00:13,610 --> 00:00:18,640
+and asked how many ways we could get
+the exact same answers.
+
+5
+00:00:21,090 --> 00:00:24,570
+The model on its own cost
+just under four cents.
+
+6
+00:00:25,190 --> 00:00:29,020
+With Genesis, it cost
+less than a penny.
+
+7
+00:00:30,700 --> 00:00:32,580
+Sounds like a win, right?
+
+8
+00:00:33,380 --> 00:00:36,460
+Then we tried a few formulas
+and a cache.
+
+9
+00:00:36,960 --> 00:00:39,330
+That was cheaper still.
+
+10
+00:00:41,330 --> 00:00:43,570
+All three got every answer right.
+
+11
+00:00:44,210 --> 00:00:46,240
+So before you switch models,
+
+12
+00:00:46,310 --> 00:00:49,140
+pick your most expensive endpoint.
+
+13
+00:00:49,800 --> 00:00:53,800
+Replay it with the simplest code
+that might work.
+
+14
+00:00:54,520 --> 00:00:57,180
+If the cache wins, ship the cache.
+
+15
+00:00:59,010 --> 00:00:59,860
+Vouch.
